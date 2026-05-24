@@ -1,0 +1,8 @@
+interface:
+  display_name: "Dabing Wechat Story"
+  short_description: "大冰连麦公众号写作"
+  brand_color: "#B45309"
+  default_prompt: "Use $dabing-wechat-story to turn a Dabing livestream conversation transcript into a WeChat public account story article."
+
+policy:
+  allow_implicit_invocation: true

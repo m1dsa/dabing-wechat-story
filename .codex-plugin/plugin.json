@@ -1,0 +1,41 @@
+{
+  "name": "dabing-wechat-story",
+  "version": "0.1.0",
+  "description": "大冰连麦故事型公众号文章整理写作 skill。",
+  "author": {
+    "name": "Qurious",
+    "email": "104624057+m1dsa@users.noreply.github.com",
+    "url": "https://github.com/m1dsa"
+  },
+  "homepage": "https://github.com/m1dsa/dabing-wechat-story",
+  "repository": "https://github.com/m1dsa/dabing-wechat-story",
+  "license": "MIT",
+  "keywords": [
+    "dabing",
+    "wechat",
+    "公众号",
+    "writing",
+    "story",
+    "skill"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Dabing Wechat Story",
+    "shortDescription": "大冰连麦公众号写作",
+    "longDescription": "把大冰连麦视频、字幕、转写稿或主题整理成适合微信公众号发布的故事型文章，强调情节、情绪、细节、观点、金句和现实启发。",
+    "developerName": "Qurious",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/m1dsa/dabing-wechat-story",
+    "defaultPrompt": [
+      "使用 dabing-wechat-story 帮我整理一段大冰连麦内容",
+      "使用 dabing-wechat-story 把这份转写稿写成公众号文章",
+      "使用 dabing-wechat-story 提炼这场连麦的故事线和现实启发"
+    ],
+    "brandColor": "#B45309",
+    "screenshots": []
+  }
+}
